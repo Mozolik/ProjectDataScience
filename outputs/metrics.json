@@ -1,0 +1,159 @@
+{
+  "dataset_shape": [
+    72274,
+    11
+  ],
+  "missing_values": {
+    "id": 0,
+    "is_tv_subscriber": 0,
+    "is_movie_package_subscriber": 0,
+    "subscription_age": 0,
+    "bill_avg": 0,
+    "reamining_contract": 21572,
+    "service_failure_count": 0,
+    "download_avg": 381,
+    "upload_avg": 381,
+    "download_over_limit": 0,
+    "churn": 0
+  },
+  "target_rate_churn_1": 0.5541411849351081,
+  "best_model": "TunedDecisionTree",
+  "results": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.8349360083016257,
+      "precision": 0.8517638228671504,
+      "recall": 0.8500624219725343,
+      "f1": 0.850912271932017,
+      "classification_report": {
+        "0": {
+          "precision": 0.814115462002786,
+          "recall": 0.8161365399534523,
+          "f1-score": 0.8151247481791415,
+          "support": 6445.0
+        },
+        "1": {
+          "precision": 0.8517638228671504,
+          "recall": 0.8500624219725343,
+          "f1-score": 0.850912271932017,
+          "support": 8010.0
+        },
+        "accuracy": 0.8349360083016257,
+        "macro avg": {
+          "precision": 0.8329396424349682,
+          "recall": 0.8330994809629932,
+          "f1-score": 0.8330185100555793,
+          "support": 14455.0
+        },
+        "weighted avg": {
+          "precision": 0.8349776806484834,
+          "recall": 0.8349360083016257,
+          "f1-score": 0.834955814610171,
+          "support": 14455.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          5260,
+          1185
+        ],
+        [
+          1201,
+          6809
+        ]
+      ]
+    },
+    {
+      "model": "DecisionTree",
+      "accuracy": 0.9358699411968177,
+      "precision": 0.9505152016282916,
+      "recall": 0.9328339575530586,
+      "f1": 0.9415915821309306,
+      "classification_report": {
+        "0": {
+          "precision": 0.9184106763724598,
+          "recall": 0.9396431342125678,
+          "f1-score": 0.928905590919549,
+          "support": 6445.0
+        },
+        "1": {
+          "precision": 0.9505152016282916,
+          "recall": 0.9328339575530586,
+          "f1-score": 0.9415915821309306,
+          "support": 8010.0
+        },
+        "accuracy": 0.9358699411968177,
+        "macro avg": {
+          "precision": 0.9344629390003757,
+          "recall": 0.9362385458828133,
+          "f1-score": 0.9352485865252398,
+          "support": 14455.0
+        },
+        "weighted avg": {
+          "precision": 0.9362008698902192,
+          "recall": 0.9358699411968177,
+          "f1-score": 0.9359353238564683,
+          "support": 14455.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          6056,
+          389
+        ],
+        [
+          538,
+          7472
+        ]
+      ]
+    },
+    {
+      "model": "TunedDecisionTree",
+      "accuracy": 0.9369768246281563,
+      "precision": 0.9517627593228968,
+      "recall": 0.9335830212234707,
+      "f1": 0.9425852398058864,
+      "classification_report": {
+        "0": {
+          "precision": 0.9193695059108821,
+          "recall": 0.9411947245927075,
+          "f1-score": 0.9301541056505406,
+          "support": 6445.0
+        },
+        "1": {
+          "precision": 0.9517627593228968,
+          "recall": 0.9335830212234707,
+          "f1-score": 0.9425852398058864,
+          "support": 8010.0
+        },
+        "accuracy": 0.9369768246281563,
+        "macro avg": {
+          "precision": 0.9355661326168894,
+          "recall": 0.937388872908089,
+          "f1-score": 0.9363696727282135,
+          "support": 14455.0
+        },
+        "weighted avg": {
+          "precision": 0.9373196933775191,
+          "recall": 0.9369768246281563,
+          "f1-score": 0.9370426137504589,
+          "support": 14455.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          6066,
+          379
+        ],
+        [
+          532,
+          7478
+        ]
+      ],
+      "best_params": {
+        "model__max_depth": 8,
+        "model__min_samples_leaf": 20
+      }
+    }
+  ]
+}
